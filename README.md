@@ -1,1 +1,1 @@
-# LinearAlgebra
+# HSE Mathematics 
